@@ -1,0 +1,596 @@
+<html class="translated-rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>مولد كلمات مرور عشوائي | أدوات المبتدئين</title>
+      <meta name="robots" content="max-image-preview:large">
+  <style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+  <link rel="stylesheet" id="wpProQuiz_front_style-css" href="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/wpProQuiz_front.min.css" type="text/css" media="all">
+<link rel="canonical" href="https://www.jyshare.com/front-end/686/">
+<meta name="keywords" content="随机密码生成器,密码生成器,随机数生成器">
+<meta name="description" content="随机密码生成器可以实现在线生成随机密码、انسخ，الاحرف الصغيرة(a..z)、الحرف الكبيرة(A..Z) 、الارقام(0..9)、اختر رقم من 1 الى 1000..">
+  <link rel="shortcut icon" href="https://static.jyshare.com/images/c-runoob-logo.ico">  
+      
+      
+    <!-- Bootstrap Core CSS -->
+  <link rel="stylesheet" href="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/bootstrap.min.css">
+
+   <!-- Custom Fonts -->
+   <link href="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/all.min.css" rel="stylesheet" type="text/css" crossorigin="anonymous">
+    <!--[if lt IE 9]> 
+        <script src="https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/html5shiv/r29/html5.min.js"></script>
+        <script src="https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    <!-- PHP 代码 -->
+    <link rel="stylesheet" href="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/style.css">
+
+    <script src="https://hm.baidu.com/hm.js?6d663ac80d8b95a60e359ffed9f3d0d0"></script><script src="https://hm.baidu.com/hm.js?6d663ac80d8b95a60e359ffed9f3d0d0"></script><script src="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/hm.js"></script><script src="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/jquery.min.js"></script>
+  <script src="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/clipboard.min.js"></script>
+<link type="text/css" rel="stylesheet" charset="UTF-8" href="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/m=el_main_css"></head>
+
+<body>
+<style>
+
+.navbar-nav .nav-item {
+  white-space: nowrap; /* 防止li内部换行 */
+}
+
+.navbar-nav .nav-link {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap; /* 防止链接文字换行 */
+}
+.navbar,.page-footer {
+
+background: rgb(75, 81, 104);
+border-width: 0px 0px 3px;
+border-bottom: 3px solid transparent;
+border-image: linear-gradient(90deg, rgb(141, 66, 108) 16%, rgb(81, 153, 211) 16%, rgb(81, 153, 211) 32%, rgb(34, 201, 148) 32%, rgb(34, 201, 148) 48%, rgb(240, 198, 18), 48%, rgb(240, 198, 18), 64%, rgb(255, 171, 77) 64%, rgb(255, 171, 77) 82%, rgb(210, 70, 93) 82%) 1 / 1 / 0 stretch;
+}
+.page-footer {
+  border-top: 3px solid transparent;
+  border-width: 3px 0px 0px;
+}
+</style>
+
+<script>
+var is_home = false;
+</script>
+<style>
+.runoob-page-content {
+    margin: 0 20px;
+}
+</style>
+
+
+<div class="runoob-page-content"> 
+
+<div class="row">
+  <div class="col-md-12">
+    <div class="card">
+          <div id="compiler" class="card-header">
+      <strong style="font-size: 16px"><i class="fa fa-key" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">مولد كلمات مرور عشوائي</font></font></strong>
+      </div>
+      <div class="card-body">
+        <div class="form-group">
+          <div class="row">
+           <div class="col-md-12">
+
+<!-- start -->
+<form data-gtm-form-interact-id="0">
+<div class="form-row">
+
+<div class="col-md-6 shadow p-3 mb-5 bg-white rounded">
+<div class="form-group row mb-2">
+<div class="col-md-8 mb-3 font-weight-bold text-secondary" style="font-size: 16px;"><i class="fas fa-user-cog"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">يثبت</font></font></div>
+  </div>
+  <div class="form-group row mb-2">
+  <div class="col-md-8 mb-3">
+  <div class="input-group input-group-lg mb-3">
+    <div class="input-group-prepend">
+    <label class="input-group-text" for="inputGroupSelect01"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">طول كلمة المرور:</font></font></label>
+    </div>
+    
+      <select id="pgLength" class="custom-select" data-gtm-form-interact-field-id="0">
+      	<script type="text/javascript">
+      		for ( i = 1; i <= 1000; i++) document.write(`<option value="${i}">${i}</option>`);	
+      	</script>
+      </select>
+      </div>
+    </div>
+   
+      
+    
+  </div>
+  
+
+  <div class="form-group form-check-inline">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" value="" checked="" id="chkl" name="chku" data-gtm-form-interact-field-id="3">
+      <label class="form-check-label" for="chkl"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
+      الأحرف الصغيرة (a..z)
+      </font></font></label>
+    </div>
+  </div>
+
+  <div class="form-group form-check-inline">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" checked="" value="" id="chku" name="chku" data-gtm-form-interact-field-id="2">
+      <label class="form-check-label" for="chku"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
+      الأحرف الكبيرة (A..Z)
+      </font></font></label>
+    </div>
+  </div>
+  
+
+ 
+  <div class="form-group form-check-inline">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" checked="" value="" id="chkn" name="chkn" data-gtm-form-interact-field-id="1">
+      <label class="form-check-label" for="chkn"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
+      الرقم (0..9)
+      </font></font></label>
+    </div>
+  </div>
+
+  <div class="form-group form-check-inline">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" checked="" value="" id="chksc" name="chku" data-gtm-form-interact-field-id="4">
+      <label class="form-check-label" for="chksc"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
+      الأحرف الخاصة
+      </font></font></label>
+    </div>
+    
+  </div>
+ 
+   
+</div>
+  <div class="col-md-6">
+    <div class="card text-center">
+      <div class="card-header">
+      <button type="button" class="btn btn-outline-primary " onclick="generatePassword();"><i class="fa fa-sync" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">إنشاء كلمة مرور</font></font></button>
+
+      <button type="button" class="btn btn-outline-warning " id="copycode"><i class="fa fa-copy" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">ينسخ</font></font></button>
+      
+      </div>
+      <div class="card-body overflow-auto my-3">
+      <h5 class="card-title display-4 font-weight-bold text-danger"><span class="badge badge-warning" id="output">bE6:bP</span></h5>
+      </div>
+    </div>
+
+  </div>
+  </div>
+
+</form>
+
+
+<!-- end -->
+
+
+
+           </div>
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+  
+</div>
+ 
+
+
+<script>
+$(function() {
+  $( "#pgLength" ).change(function() {
+    generatePassword()
+  });
+  $( "#chkl" ).change(function() {
+    generatePassword()
+  });
+  $( "#chku" ).change(function() {
+    generatePassword()
+  });
+  $( "#chkn" ).change(function() {
+    generatePassword()
+  });
+  $( "#chksc" ).change(function() {
+    generatePassword()
+  });
+})
+function generatePassword(){
+  $("#output").removeClass('is-valid')
+   var length = $("#pgLength").val();
+     var string = "abcdefghijklmnopqrstuvwxyz";
+     var strUpper="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+     var numeric = '0123456789';
+     var punctuation = '!@#$%^&*()_+~`|}{[]\:;?><,./-=';
+     var password = "";
+     while( password.length<length ) {
+         entity1 = Math.ceil(string.length*Math.random()) - 1;
+         entity2 = Math.ceil(numeric.length*Math.random()) - 1;
+         entity3 = Math.ceil(punctuation.length*Math.random()) - 1;
+         entity4 = Math.ceil(strUpper.length*Math.random()) - 1;
+          if($("#chkl").is(":checked") || $("#chku").is(":checked") || $("#chkn").is(":checked") || $("#chksc").is(":checked")) {
+            if($("#chkl").is(":checked") && password.length<length){
+              password += string.charAt( entity1 );
+            }
+            if($("#chku").is(":checked") && password.length<length){
+              password += strUpper.charAt( entity4 );
+            }
+            if($("#chkn").is(":checked") && password.length<length ){
+              password += numeric.charAt( entity2 );
+            }
+            if($("#chksc").is(":checked") && password.length<length){
+              password += punctuation.charAt( entity3 );
+            }
+          } else {
+            break;
+          }
+     }
+     if(password.trim()) {
+      $("#output").html(password.trim());
+     } else {
+      $("#output").html("لم يتم اختيار شى");
+     }
+}
+new ClipboardJS('#copycode', {
+  text: function(trigger) {
+    return $("#output").text();
+  }
+}).on('success', function(e) {
+  $("#copycode").html("انسخ")
+  setTimeout(function(){ $("#copycode").html("<i class=\"fa fa-copy\" aria-hidden=\"true\"></i>&nbsp; اضغط للنسخ"); }, 2000);
+  e.clearSelection();
+}).on('error', function(e) {
+    alert('Error!');
+});
+generatePassword();
+</script>
+
+
+  
+
+      
+</div>
+
+<!-- Footer -->
+
+
+
+
+
+
+<script src="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/toolrunoob2\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script>
+
+
+$(function() {
+  // 当点击搜索图标时
+  $(".search-icon").click(function() {
+    $(this).parent().siblings().toggle();
+  });
+
+  // 监听搜索框的输入事件
+  $('.search-input').on('input', function() {
+      const query = $(this).val().toLowerCase();
+      $(this).parent().parent().parent().siblings().find('a').each(function() {
+          const linkText = $(this).text().toLowerCase();
+          if (linkText.includes(query)) {
+              $(this).parent().show();
+          } else {
+            $(this).parent().hide();
+          }
+      });
+  });
+  //代码高亮
+
+  if ($('[data-toggle="tooltip"]').length > 0) {
+    $('[data-toggle="tooltip"]').tooltip();
+  }
+
+  if(is_home || $('#goto').length > 0) {
+    $(window).scroll(function () {
+      var _stop = $(window).scrollTop();
+      if(_stop>=100) {
+        $("#go-top").fadeIn();
+        
+      }else {
+        $("#go-top").fadeOut();
+      }
+    });
+    _current_hash = window.location.hash;
+   // console.log(_current_hash);
+    if(_current_hash) {
+     
+        var $targetEle = $(_current_hash);
+        var sTop =  $targetEle.offset().top;
+        $('html, body').stop().animate({
+            'scrollTop':sTop-100
+        }, 300, 'swing', function (e) {
+         // window.location.hash = targetEle;
+        }); 
+        console.log(sTop);
+        return false;
+     
+    }
+    $("#go-top").click(function(event){ 
+     $('html,body').animate({scrollTop:0}, 100);
+     return false;
+    });
+    // 导航
+    var _html_nav='<a class="nav-link active" href="javascript:void();"><i class="fa fa-compass" aria-hidden="true"></i> 快速导航</a>';
+    var _html_right_nav = '<button class="dropdown-item" href="#"><i class="fa fa-th-list" aria-hidden="true"></i> 快速导航</button><div class="dropdown-divider"></div>';
+    var _html_left_nav = '<dt><span class="show-list"></span></dt>';
+    for (var i=0;i<data_hrefs.length;i++)
+    { 
+        id="runoob-goto-" + data_hrefs[i];
+        _html_nav += '<a class="nav-link" href="#'+id+'">'+$("#"+id).data("text")+'</a>';
+        _html_right_nav +='<button class="dropdown-item" onclick="location.href=\'#'+id+'\'" type="button"><i class="fa fa-caret-right" aria-hidden="true"></i> '+$("#"+id).data("text")+'</button>' ;
+        _html_left_nav +='<dd><a href="#'+id+'" class="auto-scroll" data-offset="98" data-speed="500">'+$("#"+id).data("text")+'</a></dd>';
+    }
+    $(".nav-underline").html(_html_nav);
+    $("#right_nav_list").html(_html_right_nav);
+    $("#goto").html(_html_left_nav);
+    if($(".nav-scroller").is(":visible")){
+      $('a[href^="#"]').on('click', function (e) {
+       
+          e.preventDefault();
+          $(this).addClass('nav-underline-active');
+          $(this).siblings().removeClass('nav-underline-active');
+          var targetEle = this.hash;
+          var $targetEle = $(targetEle);
+          var sTop =  $targetEle.offset().top;
+          $('html, body').stop().animate({
+              'scrollTop':sTop-100
+          }, 300, 'swing', function () {
+          //   window.location.hash = targetEle;
+          });
+      });
+    } else {
+      $('a[href^="#"]').on('click', function (e) {
+          e.preventDefault();
+          
+          var targetEle = this.hash;
+          var $targetEle = $(targetEle);
+          var sTop =  $targetEle.offset().top;
+          //console.log(sTop);
+          $('html, body').stop().animate({
+              'scrollTop':sTop-98   
+          }, 300, 'swing', function () {
+          //   window.location.hash = targetEle;
+          });
+      });
+    }
+  } else { 
+    $("#top").hide();
+  }
+  
+
+  // search
+  if($('#search-name').length){
+      var _href=  $("#search-name .nav-underline-active").attr("href");
+  }
+ 
+  $('#search-name li a').each(function(){
+    $(this).on("click", function(e){
+      e.preventDefault();
+      _href = $(this).attr('href');
+      $(this).removeClass("text-muted").addClass("nav-underline-active");
+      $(this).parent().siblings().find("a").addClass("text-muted").removeClass("nav-underline-active");
+    //  console.log(_href);
+    });
+    
+  })
+
+  $('#search-button').on("click", function(e){
+   // console.log(_href);
+    _hmt.push(['_trackEvent', 'Search', 'Click', '搜索工具']);
+    keyword = $(".search").find("input:text").val();
+    window.open(_href + keyword, '_blank');
+  });
+  $(".search").find("input:text").keypress(function (e) {
+    var key = e.which;
+    if(key == 13)  // the enter key code
+    {
+      window.open(_href + $(this).val(), '_blank'); 
+      return false;  
+    }
+  });  
+
+});
+
+ // 为 <pre> 标签添加复制按钮
+ function addCopyButton(pre) {
+    const button = document.createElement('button');
+    button.className = 'copy-button';
+    button.innerHTML = '<i class="fas fa-copy"></i>';
+
+    const container = document.createElement('div');
+    container.className = 'code-container-jyshare';
+    pre.parentNode.insertBefore(container, pre);
+    container.appendChild(pre);
+    container.appendChild(button);
+
+    // console.log('按钮已插入:', button); // 检查按钮是否插入成功
+
+    button.addEventListener('click', () => {
+      //   console.log('按钮被点击'); // 检查点击事件是否触发
+        if (!navigator.clipboard) {
+            alert('您的浏览器不支持复制功能，请手动复制代码。');
+            return;
+        }
+
+        const codeBlock = pre.querySelector('code') || pre;
+        navigator.clipboard.writeText(codeBlock.textContent)
+            .then(() => {
+                button.innerHTML = '<i class="fas fa-check"></i>';
+                setTimeout(() => {
+                    button.innerHTML = '<i class="fas fa-copy"></i>';
+                }, 3000);
+            })
+            .catch(err => {
+                console.error('复制失败:', err);
+                button.innerHTML = '<i class="fas fa-times"></i>';
+                setTimeout(() => {
+                    button.innerHTML = '<i class="fas fa-copy"></i>'; 
+                }, 3000);
+            });
+    });
+}
+
+(function($){ 
+  var p=$('.runoob-item-index'); 
+  if(p.length<1) return;
+  var arr=[];
+  function part_offset_top() {
+    p.each(function () {
+      var of=$(this).offset();
+      arr.push(Math.floor(of.top));
+    });
+  }
+  function goto_current(index) {
+    var a=$('#goto dd');
+    var b=$('#goto dt');
+    if(a.length<1) return;
+    var h=a.outerHeight();
+    if (!a.eq(index).hasClass('current')) {
+      a.removeClass('current');
+      a.eq(index).addClass('current');
+     // console.log(index)
+      b.animate({
+        'top': h*index+(a.outerHeight()-b.outerHeight())/2+1
+      },50);
+    }
+  }
+  function window_scroll() {
+    var st=window.pageYOffset
+          || document.documentElement.scrollTop
+          || document.body.scrollTop
+          || 0;
+    var limit=Math.ceil(st+98);
+    var index=0;
+    for (var i = 0; i < arr.length; i++) {
+      if (limit>=arr[i]) {
+        index=i;
+      }else{
+        break;
+      }
+    }
+    if (index<0) index=0;
+    if (!p.eq(index).hasClass('current')) {
+      p.removeClass('current');
+      p.eq(index).addClass('current');
+      goto_current(index);
+    }
+  }
+  part_offset_top();
+  setTimeout(window_scroll,0);
+  $(window).on('scroll',window_scroll);
+})(jQuery);
+/* --侧边栏滚动时固定-- */
+(function($){
+  var s=$('.sidebar');
+  
+  if(s.length<1) return;
+  var c=s.children('.content-sidebar');
+  if(c.length<1) return;
+  var $parent=s.parent();
+  if($parent.length<1) return;
+  var start=0,stop=0,cHeight=0;
+  function init() {
+    var soffset=s.offset();
+    start=soffset.top;
+    stop=start+$parent.height();
+    cinit();
+  }
+  function cinit() {
+    cHeight=c.height();
+  }
+  function cClear(){
+    c.removeClass('fixed');
+    c.removeClass('absolute');
+  }
+  function check_scroll(){
+    var st=window.pageYOffset
+          || document.documentElement.scrollTop
+          || document.body.scrollTop
+          || 0;
+    if (st<=start) {
+      cClear();
+    }
+    if (st>=stop-cHeight) {
+      c.removeClass('fixed');
+      c.addClass('absolute');
+      return;
+    }
+    if (st<stop-cHeight && st>start) {
+      c.removeClass('absolute');
+      c.addClass('fixed');
+    }
+  }
+  
+  init();
+  check_scroll();
+  $(window).on('resize',init);
+  $(window).on('scroll',check_scroll);
+})(jQuery);
+
+(function () {
+  'use strict'
+
+  document.querySelector('#navbarSideCollapse').addEventListener('click', function () {
+    document.querySelector('.offcanvas-collapse').classList.toggle('open')
+  })
+})()
+</script>
+<div style="display:none;">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?6d663ac80d8b95a60e359ffed9f3d0d0";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async="" src="./مولد كلمات مرور عشوائي _ أدوات المبتدئين_files/js"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2BKSTK8N4K');
+</script>
+</div>
+
+
+<div class="modal fade" id="tg-1" tabindex="-1" role="dialog" aria-labelledby="tg-1" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title font-weight-bold text-danger"><i class="fas fa-comments-dollar"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">نصxx</font></font></h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="يغلق">
+          <span aria-hidden="true"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">×</font></font></span> 
+        </button>
+      </div>
+      <div class="modal-body">
+      <div class="text-center"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
+      xxx
+      </font></font></div>
+       
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">إنهاء</font></font></button>
+      
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+</body></html>
